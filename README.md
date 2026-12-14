@@ -31,8 +31,7 @@ The dashboard trains nothing at runtime; it loads `models/maintenance_model.jobl
 Run `python src/train.py` again after changing the dataset or training code.
 
 ## Dataset
-`data/machine_sensor_data.csv` is generated locally by `src/generate_data.py`.
-It contains realistic, intentionally simulated sensor values and a binary target:
+`data/machine_sensor_data.csv` is generated locally by `src/generate_data.py` and is not committed to the repository. Run the generator before training to create 5,000 rows of simulated sensor readings with a binary target:
 - `0`: no failure event in the simulated observation window
 - `1`: failure-risk event
 
